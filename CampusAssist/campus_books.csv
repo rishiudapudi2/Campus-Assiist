@@ -1,0 +1,5 @@
+book_id,title,author,category,total_copies,available_copies,held_copies
+B204,Computer Networks,Tanenbaum,Networking,3,3,0
+B201,Introduction to Algorithms,Cormen et al.,Algorithms,2,1,0
+B202,Data Structures in C,Reema Thareja,Programming,1,0,0
+B203,Operating System Concepts,Silberschatz,Systems,2,2,0

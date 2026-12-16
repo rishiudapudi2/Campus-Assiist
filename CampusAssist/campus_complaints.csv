@@ -1,0 +1,5 @@
+complaint_id,student_id,category,description,priority,status,seq_num,submitted_at
+1,S101,Electrical Equipment,Lab 3 main circuit breaker tripping repeatedly,4,0,3,2026-12-17 00:50
+2,S102,Water Supply,2nd floor hostel water cooler not working,3,0,4,2026-12-17 00:50
+3,S103,Classrooms,Projector HDMI cable loose in Room 104,2,0,5,2026-12-17 00:50
+4,S105,Library Services,Reading hall AC fan making loud noise,3,0,6,2026-12-17 00:50
